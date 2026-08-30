@@ -1,0 +1,1117 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+</div><audio id="audioPlayer" preload="none"></audio>
+<script src="script.js"></script>
+</body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALL ABOUT US</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/x-icon" href="assets/photos/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-overlay" id="loginOverlay">
+        <div class="floating-hearts-login" id="floatingHeartsLogin"></div>
+        <div class="login-card">
+            <div class="login-header">
+                <div class="login-icon">💜</div>
+                <h2 class="login-title">All About Us</h2>
+                <p class="login-sub">Roger & Ikbaar</p>
+            </div>
+
+            <div class="login-form">
+                <div class="input-group">
+                    <label class="input-label">Who are you?</label>
+                    <input type="text" id="loginUsername" class="login-input" placeholder="Ikbaar or Roger" autocomplete="off" />
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="loginPassword" class="login-input" placeholder="••••" autocomplete="off" />
+                        <button class="eye-btn" id="eyeBtn" type="button">👁️</button>
+                    </div>
+                    <div class="input-hint">💡 Hint: tanggal anniv kita</div>
+                </div>
+
+                <div class="login-error" id="loginError">Incorrect username or password. Try again 💔</div>
+
+                <button type="button" class="login-btn" id="loginBtn">Enter Our World ✦</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="main-content" id="mainContent" style="display:none;">
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#Video">Video</a></li>
+            <li><a href="#Music">Music</a></li>
+            <li><a href="#monthsary">Cerita Kita</a></li>
+            <li><a href="#lego">Favorite</a></li>
+            <li><a href="#randomdate">Random Date</a></li>
+        </ul>
+    </nav>
+
+    <section id="Home">
+
+        <div class="floating-hearts" id="floatingHearts"></div>
+        <div class="home-content">
+
+            <div class="home-left">
+                <div>
+                    <h1>All About US</h1>
+                    <h4>Roger and Ikbaar </h4>
+                    <h6>Let me show you what we've been up to!</h6>
+                </div>
+
+
+                <div class="days-counter-card">
+                    <div class="days-label">✦ Days Together</div>
+                    <div class="days-number-row">
+                        <div class="days-number" id="daysCount">0</div>
+                        <div class="days-unit">days</div>
+                    </div>
+                    <div class="days-start-date">
+                        Since <span>August 27, 2022</span>
+                    </div>
+                </div>
+
+                <div class="theme-song-card">
+                    <div class="song-label">✦ Photograph</div>
+                    <div class="song-title-row">
+                        <div class="song-disc-mini" id="miniDisc">
+                            <div class="disc-dot"></div>
+                        </div>
+                        <div>
+                            <div class="song-name">Photograph</div>
+                            <div class="song-artist">Ed Sheeran</div>
+                        </div>
+                    </div>
+
+                    <div class="lyric-lines">
+                        <div class="lyric-line">
+                            <span class="lyric-icon">💫</span>
+                            <div class="lyric-text"><em>"We keep this love in a photograph"</em></div>
+                        </div>    
+                    </div>
+                </div>
+            </div>
+            
+            <div class="home-right">
+                <div class="home-sticker">
+                    <img src="assets/photos/sticker1.png" alt="Cute Sticker">
+                    <img src="assets/photos/sticker2.png" alt="Cute Sticker">
+                    <img src="assets/photos/sticker3.png" alt="Cute Sticker">
+                    <img src="assets/photos/sticker4.png" alt="Cute Sticker">
+                    <img src="assets/photos/sticker5.png" alt="Cute Sticker">
+                    <img src="assets/photos/sticker6.png" alt="Cute Sticker">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section Video Utama -->
+     <section class="video-section" id="Video"></section>
+<section class="video-section">
+    <h2 class="section-title">✨ Our Special Moments ✨</h2>
+    <div class="video-container">
+        <video controls poster="assets/photos/cover.JPG">
+            <source src="assets/photos/video.mp4" type="video/mp4">
+        </video>
+    </div>
+</section>
+
+    <section id="Music">
+        <h2>🎵 Songs that reminds me of us</h2>
+        <div class="music-player-wrapper">
+            <div class="now-playing-card">
+                <div class="np-label">Now Playing</div>
+                <div class="np-title" id="npTitle">Photograph</div>
+                <div class="np-artist" id="npArtist">Ed Sheeran</div>
+                <div class="album-art">
+                    <div class="vinyl" id="vinylDisc">
+                        <div class="vinyl-center"></div>
+                    </div>
+                </div>
+                <div class="progress-bar-wrap" id="progressWrap">
+                    <div class="progress-bar-fill" id="progressFill"></div>
+                </div>
+                <div class="time-row">
+                    <span id="currentTime">0:00</span>
+                    <span id="totalTime">0:00</span>
+                </div>
+                <div class="controls">
+                    <button class="ctrl-btn" id="prevBtn">⏮</button>
+                    <button class="ctrl-btn play-btn" id="playBtn">▶</button>
+                    <button class="ctrl-btn" id="nextBtn">⏭</button>
+                </div>
+                <div class="volume-row">
+                    <span>🔈</span>
+                    <input type="range" id="volumeSlider" min="0" max="1" step="0.05" value="0.7">
+                    <span>🔊</span>
+                </div>
+            </div>
+
+            <div class="track-list" id="trackList">
+                <div class="track-item active" data-index="0" data-src="assets/music/Ed Sheeran - Photograph (Official Lyric Video) - Ed Sheeran.mp3"
+                     data-title="Photograph" data-artist="Ed Sheeran">
+                    <div class="track-num">1</div>
+                    <div class="track-info">
+                        <div class="track-name">Photograph</div>
+                        <div class="track-artist">Ed Sheeran</div>
+                    </div>
+                    <div class="track-dur">4:19</div>
+                </div>
+                <div class="track-item" data-index="1" data-src="assets/music/Nadhif Basalamah - kota ini tak sama tanpamu Official Lyric Video.mp3"
+                     data-title="Kota Ini Tak Sama Tanpamu" data-artist="Nadhif Basalamah">
+                    <div class="track-num">2</div>
+                    <div class="track-info">
+                        <div class="track-name">Kota Ini Tak Sama Tanpamu</div>
+                        <div class="track-artist">Nadhif Basalamah</div>
+                    </div>
+                    <div class="track-dur">4:32</div>
+                </div>
+                <div class="track-item" data-index="2" data-src="assets/music/Backstreet Boys - Shape Of My Heart Official HD Video.mp3"
+                     data-title="Shape of My Heart" data-artist="Backstreet Boys">
+                    <div class="track-num">3</div>
+                    <div class="track-info">
+                        <div class="track-name">Shape of My Heart</div>
+                        <div class="track-artist">Backstreet Boys</div>
+                    </div>
+                    <div class="track-dur">3:48</div>
+                </div>
+                <div class="track-item" data-index="3" data-src="assets/music/I Lay My Love on You.mp3"
+                     data-title="I Lay My Love on You" data-artist="Westlife">
+                    <div class="track-num">4</div>
+                    <div class="track-info">
+                        <div class="track-name">I Lay My Love on You</div>
+                        <div class="track-artist">Westlife</div>
+                    </div>
+                    <div class="track-dur">3:27</div>
+                </div>
+                <div class="track-item" data-index="4" data-src="assets/music/NIKI - You'll Be in My Heart Lyrics ft. Phil Collins.mp3"
+                     data-title="Youll Be in My Heart" data-artist="Niki">
+                    <div class="track-num">5</div>
+                    <div class="track-info">
+                        <div class="track-name">Youll Be in My Heart</div>
+                        <div class="track-artist">Niki</div>
+                    </div>
+                    <div class="track-dur">4:02</div>
+                </div>
+                <div class="track-item" data-index="5" data-src="assets/music/The 1975 - About You Official.mp3"
+                     data-title="The 1975" data-artist="About You">
+                    <div class="track-num">6</div>
+                    <div class="track-info">
+                        <div class="track-name">About You</div>
+                        <div class="track-artist">The 1975</div>
+                    </div>
+                    <div class="track-dur">5:26</div>
+                </div>
+                <div class="track-item" data-index="6" data-src="assets/music/LANY - anything 4 u (official lyric video).mp3"
+                     data-title="Anything 4 u" data-artist="LANY">
+                    <div class="track-num">7</div>
+                    <div class="track-info">
+                        <div class="track-name">Anything 4 u</div>
+                        <div class="track-artist">LANY</div>
+                    </div>
+                    <div class="track-dur">3:14</div>
+                </div>
+                <div class="track-item" data-index="7" data-src="assets/music/LANY  you! (official lyric video).mp3"
+                     data-title="You!" data-artist="LANY">
+                    <div class="track-num">8</div>
+                    <div class="track-info">
+                        <div class="track-name">You!</div>
+                        <div class="track-artist">LANY</div>
+                    </div>
+                    <div class="track-dur">4:34</div>
+                </div>
+                <div class="track-item" data-index="8" data-src="assets/music/Ed Sheeran - Perfect Lyrics.mp3"
+                     data-title="Drowning" data-artist="Backstreet Boys">
+                    <div class="track-num">9</div>
+                    <div class="track-info">
+                        <div class="track-name">Perfect</div>
+                        <div class="track-artist">Ed Sheeran</div>
+                    </div>
+                    <div class="track-dur">4:23</div>
+                </div>
+                <div class="track-item" data-index="9" data-src="assets/music/Sayangku.mp3"
+                     data-title="Special Bonus Track" data-artist="Sayangku">
+                    <div class="track-num">10</div>
+                    <div class="track-info">
+                        <div class="track-name">Special Bonus Track</div>
+                        <div class="track-artist">Pacarku Yang Paling Cakep</div>
+                    </div>
+                    <div class="track-dur">1:27</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="monthsary">
+        <h2>❤️ Cerita Kita</h2>
+        <h3>Sebelum kmu lanjut scroll kebawah lagi, pastiin playlist lagunya udah kmu play dulu yaa sayang, paly lagu yang pertama aja. kalau udah aku bakal tunjukin ke kmu semua moment yang udah kita lewatin bareng dari awal sampai 4 tahun terakhir ini😊: </h3>
+        <div class="monthsary-grid">
+            <div class="monthsary-card">
+                <div class="card-img-container">
+                    <img class="card-img" src="assets/photos/image1.jpg" alt="Your Photo">
+                </div>
+                <div class="card-body">
+                    <div class="card-date">1st Month • 27 Agustus, 2022</div>
+                    <div class="card-title">The Very Beginning💗</div>
+                    <p class="card-text"> Semua cerita kita mulainya dari sini,3 bulan sebelumnya kita udah kenal cuma sebatas orang asing yang sering ketemuan, jalan bareng dari yang awalnya kita sama sama canggung dan malu malu buat pegangan tangan di bioskop, akhirnya di malam sabtu tanggal 26 Agustus kmu nekat ke kostku dengan alasan minta temenin nugas, dan semua cerita kita berubah dalam 1 malam, yang dibuka dengan aku nyosor kmu duluan. kita terus jadian tanggal 27 dinihari, saling panggil sayang. Awal ngedate makan di wizzmie dan pesen gelato 1 untuk berdua, lucu bgt kalau inget itu lagi.</p>
+                </div>
+            </div>
+            <div class="monthsary-card">
+                <div class="card-img-container">
+                    <img class="card-img" src="assets/photos/image2.jpg" alt="Your Photo">
+                </div>
+                <div class="card-body">
+                    <div class="card-date">Beberapa Bulan • Desember, 2022</div>
+                    <div class="card-title">Kita Makin Deket🫂</div>
+                    <p class="card-text">Kita akhirnya mulai kenal satu sama lain, waktu aku ulangtahun tanggal 20 Desember kmu kasi aku kejutan bawain aku hadiah ultah, dan jujur aja aku salting brutal disitu, tapi aku berusaha tahan depan kmu. Terus desember kita ngerayain natal bareng, aku temenin kmu karena kmu ga bisa balik Biak, kmu sedih ga bisa ngerayain natal bareng mama, jadinya sebelum malam natal kmu ajakin aku makan all you can eat di kyokai.</p>
+                </div>
+            </div>
+            <div class="monthsary-card">
+                <div class="card-img-container">
+                    <img class="card-img" src="assets/photos/image3.jpg" alt="Your Photo">
+                </div>
+                <div class="card-body">
+                    <div class="card-date">Staycation Pertama • Desember, 2022</div>
+                    <div class="card-title">Ngerayain Tahun Baru🎉</div>
+                    <p class="card-text">Ga tau kenapa, kalau aku inget moment ini pasti ngerasa seneng aja walaupun kita sempet berantem. Kita liburan berdua ketempat tempat yang baru dan belum pernah kita datengin di malang, ke cafe yang view alam itu aku lupa namanya, ke JTP 1 main wahana sampe aku muntah karena kebanyakan makan di orens, terus ke JTP 3 walaupun cuma bentaran, ke canvildau buat bbq an, terus akhirnya ditutup dengan ke alun alun batu malemnya, walapun malang dingin, tapi karena berdua dengan kmu suasananya jadi hangat, terus sebelum balik kita sempet foto dulu sama mba kunti yang asik bgt dia bawa anaknya.</p>
+                </div>   
+            </div>
+            <div class="monthsary-card">
+                <div class="card-img-container">
+                    <img class="card-img" src="assets/photos/image4.jpg" alt="Your Photo">
+                </div>
+                <div class="card-body">
+                    <div class="card-date">Cari Kost Bareng • Februari, 2025</div>
+                    <div class="card-title">Awal Mula Living Together🤣</div>
+                    <p class="card-text">Setelah pacaran bertahun tahun dan kmu juga baru aja balik dari issma, sebelum kmu ke surabaya kmu ngajakin aku buat tinggal se kost bareng. Jujur aja ini pertama kalinya aku pacaran ngekost bareng, kayanya moment pacaran paling bahagia ada di fase ini. Kita ngekost bareng, tiap hari ketemu, malemnya bobo dalam satu selimut sambil pelukan ga pernah absen, pergi kemana mana selalu berdua, makan makanan yang sama, bener bener kaya pasangan yang ideal, dan mungkin orang lain juga bakal iri liat liat kita di moment itu.</p>
+                </div>   
+            </div>
+            <div class="monthsary-card">
+                <div class="card-img-container">
+                    <img class="card-img" src="assets/photos/image5.jpg" alt="Your Photo">
+                </div>
+                <div class="card-body">
+                    <div class="card-date">Moment Itu Tiba • September, 2025</div>
+                    <div class="card-title">Bahagia & Sedih</div>
+                    <p class="card-text">Moment ini akhirnya tiba, moment bahagia yang paling kmu tunggu tunggu, ngeliat kmu di posisi itu aku beneran ikut seneng dan banga banget sama perjuangan pacarku buat dapetin gelar S.Hum nya, tapi disisi lain aku juga sedih karena tau kamu dah harus cari kerjaan dan dapet kerjaan di jakarta, yang mana harus LDR lagi, awal awalnya emang berat, aku harus sendiri lagi dari yang awalnya kita selalu berdua terus tapi harus pisah karena LDR, tapi lama kelamaan kita sama sama mulai terbiasa lagi buat ngejalain LDR, dan hebatnya masih bisa bertahan sampai sekarang, yang mana itu ga mudah, banyak bgt cobaan yang udah kita laluin bareng bareng sampai akhirnya hubungan ini nyentuh angka 4 tahun yang itu sama sekali bukan waktu yang singkat.</p>
+                </div>   
+            </div>
+        </div>
+    </section>
+
+    <section id="lego">
+        <h2>🏢 Beberapa Kota Yang Pernah Kita Datangin🛵</h2>
+        <h3>Kmu selalu berusaha buat ajakin aku liburan ke tempat tempat yang kita sama sakali belum pernah datangin sebelunmya, tapi sebelum itu di bagian ini coba play lagu yang ke 2 yaa, ada di playlist.</h3>
+        <div class="lego-grid">
+            <div class="lego-card">
+                <div class="lego-img-container">
+                    <img class="lego-img" src="assets/photos/lego1.jpg" alt="Lego Creation 1">
+                </div>
+                <div class="lego-body">
+                    <div class="card-date">Tahun Baruan 2023</div>
+                    <div class="lego-title">📍Malang</div>
+                    <p class="lego-text">Tahun baruan di Malang bareng kmu, dari main ke Jatim Park 1 yg bikin mual, makan ramen yang jadi berantem, nginep di Dormy kejadian jam 3 subuh, ke JTP 3 walaupun cuma bentar karena udah sore tapi aku punya banyak foto kmu di kamera, terus malamnya jalan-jalan ke alun-alun Batu yang dingin sambil makan bakso ditemenin mba kunti, semuanya seru karena semuanya kita lakuin bareng, dan sampe sekarang masih jadi salah satu momen liburan yang paling aku suka ❤️.</p>
+                </div>
+            </div>
+            <div class="lego-card">
+                <div class="lego-img-container">
+                    <img class="lego-img" src="assets/photos/lego2.jpg" alt="Lego Creation 2">
+                </div>
+                <div class="lego-body">
+                    <div class="card-date">Ngecamp Marawati</div>
+                    <div class="lego-title">📍Mojekerto</div>
+                    <p class="lego-text">Ini liburan kita yang paling beda, kita nge camp sambil bawa peralatan masak sendiri, beli sosis sama ayam di pasar buat digrill bareng di pinggir sungai, terus main air pakai ban sampai badan luka luka kebentur batu, pagi pagi bangun kedinginan dan rebutan selimut sampe nempel bgt berdua, tapi tetep seru karena kita bener bener seru seruan disitu terutama yang di tenda malem malem hehe becanda yank, terus baliknya yang cape kmu harus bawa edy dan nahan aku di belakang yang ngantuk😭.</p>
+                </div>
+            </div>
+            <div class="lego-card">
+                <div class="lego-img-container">
+                    <img class="lego-img" src="assets/photos/lego3.jpg" alt="Lego Creation 3">
+                </div>
+                <div class="lego-body">
+                    <div class="card-date">Coban Rondo</div>
+                    <div class="lego-title">📍Malang</div>
+                    <p class="lego-text">Kalau ini libuarn yang paling dadakan, gada plan sebelumnya karena awalnya cuma mau ke cafe korea yang ada di pasuruan itu. Terus kmu ajak aku buat sekalian sampe ke malang, kita cari penginapan di oyo tapi malah berantem lupa kenapa, kita juga gada bawa baju ganti dan tidur pake baju yg bau. Besoknya ke coban rondo main labirin, panahan, tembak tembakan terus kehujanan bareng pake mantel, setelah itu kita ke pasar apung yang di malang, masuk museum lanjut beli jajan lalu duduk di tepian sungainya sambil nunggu sunset</p>
+                </div>
+            </div>
+            <div class="lego-card">
+                <div class="lego-img-container">
+                    <img class="lego-img" src="assets/photos/lego4.jpg" alt="Lego Creation 4">
+                </div>
+                <div class="lego-body">
+                    <div class="card-date">Tahun Baruan 2026</div>
+                    <div class="lego-title">📍Jakarta</div>
+                    <p class="lego-text">Liburan yang mepet bgt sama jadwal sidangku, aku balik dari jakarta langsung lanjut sidang skripsi jadinya selama di jakarta aku agak kepikiran sama sidangku, tapi semuanya seru di jakarta, pertama kalinya kita nyobain screen x CGV dan nonton Avatar 3 yang dulu di Avatar 2 kita sempet nanya masih bisa ga yaa nonton bareng lg, terus lanjut ke HI, ke Blok M cariin kmu topi doang buat ke Aquarium. sampai di Aquarium kmu ngerasa bajumu kureng dan mendadak beli di uniqlo, lanjut foto foto yang banyak terus malemnya liat lampu natal di CP, lanjut ke perpus nemenin kmu belajar dan aku juga nyiapin buat sidang. Malemnya lanjut ke PP buat liat eskalator viral karena kmu fomo buat foto di situ. Akhirnya tahun baruan di HI sampe kita desek desekan dan ketinggalan KRL, terakhir ke gelodok sama kota tua nyobain naik bajai. Pas balik kmu nemenin aku ke stasiun dan disitu sedih sekali kmu naik KRL aku masih nungguin keretaku, rasanya aku pengen ikut masuk pake KRL aja ke surabayanya.</p>
+                </div>
+            </div>
+            <div class="lego-card">
+                <div class="lego-img-container">
+                    <img class="lego-img" src="assets/photos/lego5.jpg" alt="Lego Creation 5">
+                </div>
+                <div class="lego-body">
+                    <div class="card-date">Long Weekend </div>
+                    <div class="lego-title">📍Bandung</div>
+                    <p class="lego-text">Ya sebenarnya ini juga dadakan, yang awal rencananya mau ke magelang liat festifal lampion, tapi karena aku yang lama minta izin akhirnya kita ga dapet hotel dan tiket kereta. Cadangannya ke bandung, tapi di bandung juga ga kalah seru, mungkin karena aku dah lama ga ketemu kmu makanya pas di bandung aku pengen di hotel aja ga kemana mana biar bisa berduaan sama kmu, cuma tar jadi rugi kita dah jauh jauh masa cuma di hotel aja, kmu ajak aku ke pasar apung, malamnya ke braga foto sama setan. Pas balik hotel ada kejadian lucu waktu kmu berusaha beraniin diri buat beli sesuatu, mukamu lucu bgt disitu pas keluar indomaret malu sambil liat ke aku. Besoknya kita ke braga lagi naik banros lalu beli tiramisusu yg enak bgt, dan kmu beliin oleh oleh buat ibu juga. Liburan yang ini beneran berasa singkat kita cuma beberapa hari doang dan kmu udah harus balik jakarta masuk kerja, padahal aku pengen kita punya waktu lebih lama lagi sama kmunya.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="randomdate">
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="assets/photos/d1.jpg" alt="First Flower">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍 Italy, IISMA </div>
+                    <div class="ov-icon">💐</div>
+                    <div class="ov-text">Jujur ini foto kmu paling cakep pas iisma, setiap hari aku bisa liatin </div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d2.jpg" alt="First Alone Date">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍 Biak, Rumah</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Kmu baru balik iisma, dan kita LDR tahun baruannya.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d3.jpg" alt="First Ice Cream Date">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍 Surabaya, Kost KTT</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Hari pertama kmu balik ke surabaya dari 1 semester di poland dan nginep di kost ku.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d4.jpg" alt="First Matabungkay not as a friend HAHAHA">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍 Surabay, Cari Kost</div>
+                    <div class="ov-icon">💞</div>
+                    <div class="ov-text">Kmu ajak aku ngekost bareng dan kita mulai cari kost.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d5.jpg" alt="Ms. Secretary with her baby">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍 Surabaya, Uda Wandi</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Kita mam uda wandi karena laper abis cari kost</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d6.jpg" alt="First Christmas Together">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍 Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💞</div>
+                    <div class="ov-text">Hari pertama nge kost bareng yeyyyy, makan ayam butter milk berdua.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d7.jpg" alt="Ukay-ukay Date">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍 Surabaya, Gacoan</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Setelah ngekost bareng kemana mana jadi berdua terus, bahkan makan gacoan tengah mlm </div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d8.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">A Hal yang tiap hari aku liat kalau di kost.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d9.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Kota Lama</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Jalan jalan ke kota lama, terus aku anterin kmu rapat AIYA.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d10.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💔</div>
+                    <div class="ov-text">Mandiin woffiee, dia dah lama blom mandi wktu itu.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d11.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Lupa kmu lg ngerjain apa, pas lagi fokus fokusnya tambah sexy.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d12.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Kmu abis potong rambut tapi mau minta peluk, padahal banyak sisa rambut.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d13.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Tiap malem aku dah sering liatin kmu bobo kaya gini.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d14.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Mam masakan sehat ga tau kenapa bisa ngide bikin ini.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d15.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Orpheus</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Nyusul kmu nugas padahal sebelumnya kita lagi berantem.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d16.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Setelah sekian lama kmu akhirnya nyapu kosan.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d17.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Tsukaramen</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Makan ramen dan tempatnya rame bgt.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d18.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Night Ride</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Sering jalan jalan bareng edy ga tau kemana aja.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d19.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Royal XXI</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Nonton film Joko Anwar, tapi kmu ga mau ikutan foto.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d20.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Xteam GYM</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Awal nge gym bareng, tapi aku ga bisa fokus latihan liatin kmu terus hehe.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d21.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Kmu lagi rapat sama kak cr kalau ga salah pake bahasa malay.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d22.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Jatim EXP</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Nonton disney on ice yeyyy ketemu elsa, ini minta fotoin pak satpam.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d23.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Jatim EXP</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Sebelum acaranya mulai.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d24.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Jatim EXP</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Ini kalau ga salah minta fotoin panitianya.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d25.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Kogu</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Nemenin kmu nugas, tah itu skripsi atau project iyecmu aku lupa.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d26.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Night Ride</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Jalan jalan sama edy lagi liat sunsetnya surabaya.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d27.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Mandiin edy dan dia lagi ngobrol sama temennya.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d28.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💔</div>
+                    <div class="ov-text">Woffiee yang selalu di tinggal bareng temen temennya.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d29.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Kmu ketiduran di atas aku waktu kita lagi ngobrol.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d30.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Aku gangguin kmu nugas.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d31.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Sidoarjo, Ahjumma</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Kmu ajakin aku mam korea sampe sidoarjo.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d32.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Sidoarjo</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Balik makan ke mall yang punya uniqlo paling besar ketemu stich.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d33.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Sidoarjo</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Gara gara stich kmu mulai obsess sama dia.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d34.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pemandangan yang tiap hari aku liat di kost.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d35.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Mam enak, aku masak sebanyak ini sendiri ga di bantuin.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d36.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Kmu ketiduran, cape dari kampus sampe lupa ganti baju.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d37.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Ini ga tau kenapa jadi foto kmu yang paling lucu.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d38.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Maskeran bareng di kosan.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d39.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💔</div>
+                    <div class="ov-text">Kmu tidur duluan tapi ga peluk aku.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d40.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, UNAIR</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Nemenin kmu ngurus berkas yudisium di kampus.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d41.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Akhirnya kmu sama woffie bisa akur berdua.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d42.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Demandailing</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Mam demandailing sebelum kmu ninggalin aku ke jakarta.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d43.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, PCM</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Jalan jalan terakhir sebelum berangkat, kmu foto sama steve roger.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d44.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, Kebayoran</div>
+                    <div class="ov-icon">💔</div>
+                    <div class="ov-text">LDR lagi kmu di jakarta awal awal dapet kerjaan.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d45.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Aku jadi masak buat sendiri aja, gada kmunya.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d46.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Kedai Bakmi</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Kmu balik ke surabaya, tapi aku lupa ini ngapain.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d47.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Kmu ketiduran sampe banjir ngiler di bajuku .</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d48.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Janji Jiwa</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Jadi jamet cakep waktu kita ke janji jiwa.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d49.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Nyobain ikan bakar karena bingung mau ke bangkok crab atu ngga, sebelum kmu ninggalin aku lagi ke jakarta.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d50.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ngagel, Kost Comfee</div>
+                    <div class="ov-icon">💔</div>
+                    <div class="ov-text">Kita LDRan lagi, kmu dah balik ke jakarta.</div>.
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d51.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, UNAIR</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Kmu balik lagi ke surabaya cuma buat wisuda bentaran.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d52.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">🥵</div>
+                    <div class="ov-text">Kmu di jakarta terus kasi pap foto ini yg hampir bikin aku mimisan.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d53.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Kost Casa</div>
+                    <div class="ov-icon">💓</div>
+                    <div class="ov-text">Aku jadi berdua lagi sama woffiee, ini udh pindah kost.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d54.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, FTL</div>
+                    <div class="ov-icon">🥵</div>
+                    <div class="ov-text">Dikasi pap ini lagi yang bikin aku...</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d55.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Kost Casa</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Hari hari aku cuma sama woffiee aja di kosan.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d56.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Kost Casa</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Masih sama woffiee gada kmu yang nemenin.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d57.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Uda Wandi</div>
+                    <div class="ov-icon">💓</div>
+                    <div class="ov-text">Kmu sempetin balik surabaya, aku lupa karena apa.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d58.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Surabaya, Kost Casa</div>
+                    <div class="ov-icon">🥵----</div>
+                    <div class="ov-text">Kmu nginep di kostku dengan kondisi pentol, tapi disini cakep bgt jujur.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d59.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ciloto</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Kmu ada pelatihan BRI di ciloto, gada kabar sampe 3 harian.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d60.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Kmu selesai pelatihan yang di ciloto, nunggu penempatan ojt.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d61.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, FTL</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap tiap hari yang sering aku tunggu tunggu kalau kmu lagi gym.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d62.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, GI</div>
+                    <div class="ov-icon">💕</div>
+                    <div class="ov-text">Kmu ajakin aku liburan tahun baru di jakarta.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d63.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, GI</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Mam gyukaku, terus lanjut nonton avatar 3 di screen x.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d64.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, Blok M</div>
+                    <div class="ov-icon">💓</div>
+                    <div class="ov-text">Ke blok m cuma buat cari topi aja.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d65.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, CP</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Sampe aquarium kmu ganti baju sampe beli dadakan di uniqlo.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d66.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, CP</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Difotoin sama pacarku.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d67.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta CP</div>
+                    <div class="ov-icon">💔</div>
+                    <div class="ov-text">Gantian aku yang fotoin kmu, tapi kmu ga suka sama hasilnya.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d68.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, PP</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Ngikutin orang fomo yang foto di eskalator viral.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d69.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, Blok M</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Blok M lagi, makan ayam pop, padahal kita abis motoran keujanan.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d70.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, HI</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Naik MRT ke Hi buat tahun baruan, kmu dipepetin satpak kaya copet.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d71.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta, Jatinegara</div>
+                    <div class="ov-icon">💔</div>
+                    <div class="ov-text">Selesai liburan di jakarta, sedih sekali kmu naik krl aku naik kajj.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d72.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Malang</div>
+                    <div class="ov-icon">💓</div>
+                    <div class="ov-text">Kmu di tempatin ojt di malang, aku seneng karena deket sby.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d73.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Malang, Kost</div>
+                    <div class="ov-icon">💔</div>
+                    <div class="ov-text">Aku ke malang, tapi pas itu hpmu jatuh dan layarnya rusak terus kita perbaiki.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d74.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Malang, Kost</div>
+                    <div class="ov-icon">💗</div>
+                    <div class="ov-text">Buka puasa bareng kmu di malang, kmu juga ikutan nemenin aku puasa.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d75.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Kmu dah di jakarta kayanya ini, cakep bgt kalau pakai batik .</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d76.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Bandung, Pasar Apung</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Liburan ke bandung, ke tempat tempat yg sama sekali aku blom pernah kesitu.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d77.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Bandung, Lembang</div>
+                    <div class="ov-icon">💞</div>
+                    <div class="ov-text">Foto bareng yang paling aku suka, walaupun mbanya ga bisa fotoin.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d78.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Bandung, Braga</div>
+                    <div class="ov-icon">💓</div>
+                    <div class="ov-text">Ngantri tiramisusu sampe lebih dari 1 jam an, padahal kita bisa pake buat hal lainnya.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d79.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Bandung, Asia Afrika</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Foto bareng sama setan.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d80.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">💞</div>
+                    <div class="ov-text">Selesai liburan kmu lanjut lagi masuk kerja.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d81.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Klau lagi pake batik emang gada obat, cakep bgt pacarku.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d82.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">💖</div>
+                    <div class="ov-text">Ini juga, aku bisa liatin foto ini seharian.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d83.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Malang</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap favorite: ga tau kenapa suka aja.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d84.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Biak</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap favorite: kmu kasi pap pake kaos gada lengan.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d85.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Malang</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap favorite: suka aja kalau kmu foto di gym.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d86.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap favorite: outfit kmu disini ngefit, jadi suka aku liatnya.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d87.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Ciloto</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap favorite: yaa sama aja karena lagi di gym hehe.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d88.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap favorite: ya tetep sama karena di gym.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d89.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap favorite: ga tau kenapa kmu disini kaya keliatan tinggi.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d90.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap favorite: cakep aja abis potong rambut rapi gitu.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d91.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Kim's Home</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap favorite: pap di gym, terus shouldermu keliatan nge pump awww.</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="assets/photos/d92.jpg" alt="Memorable Day">
+                <div class="gallery-overlay">
+                    <div class="ov-label">📍Jakarta</div>
+                    <div class="ov-icon">🥰</div>
+                    <div class="ov-text">Pap favorite: di gym dengan kondisi pentol tapi cakep gini.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </div><audio id="audioPlayer" preload="none"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
